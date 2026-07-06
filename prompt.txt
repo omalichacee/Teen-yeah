@@ -1,0 +1,21 @@
+Hi, I want to build a five-page website. It's a teen blog called Teen, yeah! It should be faith-based, but not boring or preachy, more fun and relatable for teenagers. Do not use JavaScript. Let this be done with just HTML and CSS. It also needs to be mobile responsive, since our target users are mainly phone users.
+
+It's going to be a 5 page website.
+
+Here's the name of the pages; Home, Lifestyle, Hustle, Culture, and Community.
+
+Here's the hexcodes you will be using
+#FF4D8D
+#7C3AED
+#34D399
+#FCD34D
+#F5F3FF
+#1E293B
+
+For the navbar, I want dropdown menus for each page. Create a hamburger menu using only CSS. No JavaScript please.
+
+That checkbox trick you mentioned, let's use it. Let the navbar and footer be sticky and across the 5 pages.
+
+On index.html. Put a bible verse as a banner side by side with a hero section with a story headline. Leave a little space below the hero session for advertisements.
+
+Build the rest of the pages. Thank you
